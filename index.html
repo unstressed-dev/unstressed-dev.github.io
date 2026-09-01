@@ -1,24 +1,77 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <link rel="stylesheet" href="main.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Devin's Website</title>
   </head>
+  <script
+    src="https://kit.fontawesome.com/3898e83c83.js"
+    crossorigin="anonymous"
+  ></script>
   <body>
     <header>
       <nav>
-        <div>unstdv.</div>
-        <ul>
-          <li>Home</li>
-          <li>Portfolio</li>
-          <li>About</li>
-        </ul>
+        <div id="logo">unstdv.</div>
       </nav>
     </header>
     <main>
-      <section id="hero"></section>
+      <section id="hero">
+        <div id="hero-t"><!--Perhaps some Buttons above?--></div>
+        <div id="hero-c">
+          <h1 id="title" style="text-align: center">Thanks for Stopping By.</h1>
+        </div>
+        <div id="hero-b"><!--Perhaps some Buttons below?--></div>
+      </section>
+      <section id="about">
+        <h2 style="text-align: center">About</h2>
+        <p>
+          I'm Devin, a high school junior aspiring to be a biochemical engineer
+          and drug researcher. I am currenting learning some web development and
+          plan on creating more projects in the future.
+        </p>
+      </section>
+      <section id="progress">
+        <strong
+          ><p style="text-align: center">
+            I know a few things. It's not much, but I'm still learning. Here are
+            somethings I would say I am familiar and comfortable with.
+          </p></strong
+        >
+        <ul id="skills-icon-list">
+          <li><i class="devicon-html5-plain" alt="html5"></i></li>
+          <li><i class="devicon-css3-plain" alt="css3"></i></li>
+          <li><i class="devicon-cplusplus-plain" alt="c++"></i></li>
+          <li><i class="devicon-python-plain" alt="python"></i></li>
+          <li><i class="devicon-javascript-plain" alt="js"></i></li>
+          <li><i class="devicon-fedora-plain" alt="fedora"></i></li>
+        </ul>
+      </section>
+      <section id="featured-projects">
+        <h2 style="text-align: center">Featured Projects</h2>
+        <p style="text-align: center">Nothing yet... Stay Tuned</p>
+      </section>
     </main>
-    <footer></footer>
+    <footer>
+      <h2 style="text-align: center">Quick Links</h2>
+      <div id="footer-links">
+        <ul id="footer-links-icons">
+          <li>
+            <a href="https://www.linkedin.com/in/devln/"
+              ><i class="fa-brands fa-square-linkedin" alt="linkedin"></i
+            ></a>
+          </li>
+        </ul>
+        <ul id="footer-links-text">
+          <li><a href="#hero">Back Up Top</a></li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>
